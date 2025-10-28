@@ -1,0 +1,7 @@
+{
+  "name": "Benni's Bears and Eli's Elephants: Los Animales",
+  "description": "A fun and engaging Spanish language learning app for kids. Progress through ten rounds of questions, answer them all correctly, and win an animated animal prize at each level!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
